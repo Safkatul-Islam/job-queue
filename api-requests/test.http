@@ -1,0 +1,11 @@
+### Submit a new job
+POST http://localhost:8080/jobs
+Content-Type: application/json
+
+{
+  "jobType": "SEND_EMAIL",
+  "payload": "{\"to\": \"user@example.com\", \"subject\": \"Welcome\"}"
+}
+
+### Check job status — paste the id from the response above
+GET http://localhost:8080/jobs/928addb4-0206-48b6-9dba-7dad51c7f97c

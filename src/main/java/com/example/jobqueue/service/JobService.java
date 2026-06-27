@@ -5,8 +5,6 @@ import com.example.jobqueue.model.Job;
 import com.example.jobqueue.repository.JobRepository;
 import org.springframework.stereotype.Service;
 
-import java.util.UUID;
-
 @Service
 public class JobService {
 

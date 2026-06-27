@@ -3,7 +3,6 @@ package com.example.jobqueue.service;
 import com.example.jobqueue.dto.JobRequest;
 import com.example.jobqueue.model.Job;
 import com.example.jobqueue.repository.JobRepository;
-import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Service;
 
 import java.util.UUID;
